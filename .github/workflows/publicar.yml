@@ -1,0 +1,36 @@
+name: Publicar matérias aprovadas
+on:
+  schedule:
+    - cron: '17 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: publicacao-editorial
+  cancel-in-progress: false
+jobs:
+  publicar:
+    if: vars.PUBLICAR_APROVADOS == 'true' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - id: fila
+        run: |
+          node scripts/agendar.mjs
+          git add -A -- aprovados content
+          if ! git diff --cached --quiet; then echo "pronta=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.fila.outputs.pronta == 'true'
+        run: |
+          npm run build
+          npm run check
+          python3 scripts/verificar.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publicar matérias aprovadas do Memória Musical"
+          git push

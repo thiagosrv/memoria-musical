@@ -1,0 +1,39 @@
+{
+  "fontes": [
+    {
+      "id": "lp",
+      "nome": "Encyclopaedia Britannica · História do fonógrafo e do LP",
+      "url": "https://www.britannica.com/technology/phonograph"
+    },
+    {
+      "id": "beatles",
+      "nome": "The Beatles · Sgt. Pepper’s Lonely Hearts Club Band",
+      "url": "https://www.thebeatles.com/sgt-peppers-lonely-hearts-club-band"
+    },
+    {
+      "id": "zeppelin",
+      "nome": "Led Zeppelin · Discografia oficial, quarto álbum",
+      "url": "https://discography.ledzeppelin.com/lz4"
+    },
+    {
+      "id": "clash",
+      "nome": "London Museum · How London shaped The Clash",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-london-shaped-the-clash/"
+    },
+    {
+      "id": "rio",
+      "nome": "Rock in Rio · História do festival",
+      "url": "https://rockinrio.com/rio/pt-br/historia/"
+    },
+    {
+      "id": "queen",
+      "nome": "Queen · Arquivo de shows de 1985",
+      "url": "https://www.queenonline.com/live/1985"
+    },
+    {
+      "id": "nirvana",
+      "nome": "Rock & Roll Hall of Fame · Nirvana",
+      "url": "https://rockhall.com/inductees/nirvana/"
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+.bandsToggle,
+.bandLine,
+.bandSearch,
+.bandHits a,
+.bandAll,
+.bandCount,
+.bandCount button,
+.bandGrid a,
+.listen a,
+.catalogSource a,
+.bandStories a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.bandsToggle[aria-expanded='true'],
+.bandsToggle[data-current='true'],
+.bandMenu .tag,
+.bandsPage .tag,
+.bandPage .tag,
+.bandAll,
+.bandCount button,
+.bandHits a:hover,
+.bandGrid a:hover,
+.catalogSource a:hover,
+.bandStories a:hover {
+  color: #ed8383;
+}
+.bandsToggle[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.bandMenu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(500px, 96vw);
+  padding: 16px 25px 24px;
+  background: #141414;
+  border: 1px solid #383535;
+  border-top: 3px solid var(--red);
+  box-shadow: 0 22px 40px #0009;
+  max-height: calc(100dvh - var(--nav) - 8px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.bandLine,
+.bandAll,
+.bandHits a,
+.bandGrid a,
+.bandStories a {
+  justify-content: space-between;
+}
+.bandLine strong {
+  font: 400 25px/1.2 var(--title);
+  text-transform: uppercase;
+}
+.bandMenu .bandSearch {
+  margin: 14px 0;
+}
+.bandSearch {
+  background: #1a1919;
+  border: 1px solid #494646;
+  border-radius: 4px;
+  gap: 14px;
+  padding: 0 15px;
+  color: #ccc;
+}
+.bandSearch:focus-within {
+  border-color: #f69797;
+}
+.bandSearch input {
+  color: white;
+  outline: none;
+  border: 0;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+}
+.bandSearch input::placeholder {
+  color: #b4b2b2;
+}
+.bandLetters {
+  display: grid;
+  grid-template-columns: repeat(27, minmax(0, 1fr));
+  gap: 5px;
+}
+.bandMenu .bandLetters {
+  grid-template-columns: repeat(9, 1fr);
+}
+.bandLetters button,
+.bandScope button {
+  border: 1px solid #423f3f;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 38px;
+}
+.bandLetters button:first-child {
+  font-size: 12px;
+}
+.bandLetters button:hover,
+.bandScope button:hover {
+  border-color: #e07e7e;
+}
+.bandLetters button[aria-pressed='true'],
+.bandScope button[aria-pressed='true'] {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+.bandAll {
+  margin: 14px 0;
+  padding: 6px 0;
+  font-weight: 650;
+}
+.bandMenu .tag {
+  color: #cbc5c5;
+  font-size: 10px;
+  margin: 8px 0;
+}
+.bandHits {
+  max-height: 227px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.bandHits a,
+.bandHits button {
+  padding: 10px 5px;
+  border-top: 1px solid #353232;
+  font-weight: 550;
+}
+.bandHits svg,
+.bandGrid svg {
+  color: #bf7777;
+}
+.bandAll:hover,
+.bandCount button:hover,
+.listen a:hover {
+  color: white;
+}
+.bottom .wrap {
+  flex-wrap: wrap;
+}
+.directoryIntro {
+  background:
+    linear-gradient(
+      90deg,
+      #0b0a0a 12%,
+      #0b0a0af5 29%,
+      #0b0a0a97 58%,
+      #0b0a0a12 90%
+    ),
+    linear-gradient(0deg, #101010 0%, transparent 40%),
+    url('/images/palco.webp') right 38% / 70% auto no-repeat;
+  padding: clamp(38px, 4vw, 64px) 0 clamp(45px, 5vw, 88px);
+}
+.directoryIntro h1,
+.bandIntro h1 {
+  font-size: clamp(60px, 6.6vw, 100px);
+  line-height: 1.12;
+  margin: 17px 0;
+  letter-spacing: -0.015em;
+}
+.directoryIntro h1 span {
+  display: inline-block;
+  font:
+    400 0.64em/1.1 'Permanent Marker',
+    cursive;
+  color: #e27070;
+  transform: rotate(-5deg);
+  margin-left: 0.12em;
+}
+.directoryIntro p:last-child,
+.bandOrigin {
+  font-size: clamp(16px, 1.5vw, 21px);
+  color: #dcd6d6;
+}
+.directory {
+  padding: 0 0 80px;
+  min-height: 55vh;
+}
+.bandControls {
+  margin-bottom: 8px;
+}
+.bandControls .bandSearch {
+  margin-bottom: 16px;
+}
+.bandControls .bandLine {
+  margin-top: 20px;
+}
+.bandScope {
+  display: flex;
+  gap: 7px;
+}
+.bandScope button {
+  padding: 0 16px;
+  font-size: 13px;
+}
+.bandCount {
+  color: #ccc;
+  gap: 16px;
+  font-size: 14px;
+}
+.bandCount button {
+  font-weight: 600;
+}
+.emptyBand {
+  padding: 60px 0;
+  text-align: center;
+}
+.bandGroup {
+  display: grid;
+  grid-template-columns: 9% 1fr;
+  margin-top: 30px;
+  border-top: 1px solid #484343;
+  padding-top: 12px;
+}
+.bandGroup h2 {
+  color: #dd6868;
+  font-size: clamp(38px, 4vw, 60px);
+  padding: 10px 0;
+}
+.bandGroup:first-of-type h2 {
+  font-size: clamp(30px, 3vw, 44px);
+}
+.bandGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 3%;
+}
+.bandGrid a {
+  min-height: 86px;
+  padding: 12px 5px;
+  border-bottom: 1px solid #2e2c2c;
+}
+.bandGrid a:hover {
+  background: #211919;
+}
+.bandGrid b {
+  display: block;
+  line-height: 1.25;
+  font-size: clamp(17px, 1.4vw, 21px);
+  font-weight: 650;
+}
+.bandGrid small {
+  display: block;
+  color: #b1aeae;
+  font-size: 14px;
+  margin-top: 4px;
+}
+.bandIntro {
+  background:
+    radial-gradient(ellipse 50% 110% at 78% 49%, #412323 0%, transparent 75%),
+    #0c0b0b;
+  border-bottom: 1px solid #362d2d;
+  overflow: hidden;
+}
+.bandIntro .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 44px 0 54px;
+}
+.bandText {
+  width: 60%;
+}
+.bandIntro .back {
+  width: fit-content;
+  color: #ccc;
+  margin-bottom: 44px;
+}
+.bandIntro .back:hover {
+  color: white;
+}
+.bandIntro h1 {
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  font-size: clamp(52px, 7.1vw, 106px);
+}
+.bandIntro h1.longName {
+  font-size: clamp(44px, 6vw, 86px);
+}
+.bandOrigin span {
+  color: #ea7373;
+  margin: 0 8px;
+}
+.sleeve {
+  width: 36%;
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  transform: rotate(-5deg);
+  margin-right: 1%;
+}
+.record {
+  position: absolute;
+  z-index: -1;
+  height: 98%;
+  aspect-ratio: 1;
+  right: 0;
+  top: 2%;
+  border-radius: 50%;
+  border: 2px solid #171717;
+  box-shadow:
+    1px 2px 1px #666,
+    0 8px 30px #0009;
+  background:
+    radial-gradient(
+      circle,
+      #111 1%,
+      #eed9b9 1.2% 2%,
+      #a63737 2.2% 20%,
+      #0c0c0c 20.5% 23%,
+      transparent 24%
+    ),
+    repeating-radial-gradient(
+      circle,
+      #0002 0px 1px,
+      #ffffff14 1px 1.3px,
+      #0002 1.4px 2.6px
+    ),
+    conic-gradient(
+      from 20deg,
+      #080808,
+      #3a3a3a 10%,
+      #040404 15%,
+      #161616 22%,
+      #060606 28%,
+      #545454 35%,
+      #121212 43%,
+      #060606 49%,
+      #454545 63%,
+      #030303 70%,
+      #292929 87%,
+      #080808
+    );
+}
+.jacket {
+  width: 63%;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  background-color: #b64a4a;
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: multiply;
+  isolation: isolate;
+  padding: 4%;
+  border: 1px solid #dea1a160;
+  box-shadow: 6px 6px 20px #0009;
+}
+.jacket:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(145deg, #bc3535a3, transparent 80%),
+    repeating-linear-gradient(100deg, #fff1, transparent 1px, transparent 3px);
+  z-index: -1;
+}
+.jacket div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 2.15cqw;
+  letter-spacing: 0.16em;
+  font-weight: 650;
+  text-transform: uppercase;
+}
+.jacket strong {
+  font: 400 16cqw/1.03 var(--title);
+  text-transform: uppercase;
+  color: #fff0df;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  letter-spacing: -0.02em;
+}
+.jacket svg {
+  width: 5cqw;
+  height: 5cqw;
+}
+.bandContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  padding: 56px 0 68px;
+}
+.bandPage h2 {
+  font-size: clamp(30px, 2.8vw, 44px);
+  line-height: 1.14;
+  margin-bottom: 18px;
+}
+.history p,
+.listen p {
+  color: #dad6d6;
+  font-size: clamp(17px, 1.3vw, 20px);
+  line-height: 1.68;
+}
+.listen {
+  margin-top: 36px;
+  padding: clamp(22px, 2.5vw, 36px);
+  border-left: 3px solid var(--red);
+  background: linear-gradient(125deg, #2d1a1a, #1a1616);
+}
+.listen .tag:before {
+  display: none;
+}
+.listen h2 {
+  margin: 16px 0 10px;
+  font-size: clamp(26px, 2.1vw, 36px);
+}
+.listen p {
+  font-size: 17px;
+}
+.listen a,
+.catalogSource a {
+  font-size: 14px;
+  font-weight: 650;
+  color: #f29292;
+  width: fit-content;
+}
+.listen a {
+  margin-top: 20px;
+}
+.bandStories {
+  margin-top: 40px;
+}
+.bandStories h2 {
+  font-size: 28px;
+}
+.bandStories a {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  font-weight: 600;
+}
+.discography p {
+  margin-top: -6px;
+  color: #bbb;
+  font-size: 15px;
+}
+.discography ol {
+  margin: 22px 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--line);
+}
+.discography li {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  border-top: 1px solid var(--line);
+  padding: 13px 0;
+  font-size: 17px;
+  font-weight: 550;
+}
+.discography time {
+  font-variant-numeric: tabular-nums;
+  color: #eb8585;
+}
+.discography small {
+  display: block;
+  color: #bfbaba;
+  font-size: 13px;
+  font-weight: 400;
+}
+.catalogSource {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.catalogSource a {
+  font-size: 13px;
+  color: #c7c2c2;
+}
+.explore {
+  border-top: 1px solid var(--line);
+  padding: 42px 0 66px;
+}
+.explore .bandGrid {
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 20px;
+}
+@media (max-width: 1100px) {
+  .bandControls .bandLetters {
+    grid-template-columns: repeat(14, 1fr);
+  }
+  .bandGrid,
+  .explore .bandGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .bandContent {
+    gap: 5%;
+  }
+}
+@media (max-width: 900px) {
+  .bandsToggle {
+    justify-content: space-between;
+  }
+  .bandMenu {
+    width: min(530px, 100vw);
+  }
+  .bandIntro .back {
+    margin-bottom: 24px;
+  }
+  .directoryIntro {
+    background-size: cover;
+  }
+}
+@media (max-width: 730px) {
+  .bandMenu {
+    padding: 12px 18px 18px;
+  }
+  .bandMenu .bandSearch {
+    margin: 9px 0;
+  }
+  .bandMenu .bandLetters {
+    gap: 4px;
+  }
+  .bandLetters button {
+    min-height: 35px;
+  }
+  .bandAll {
+    margin: 10px 0;
+  }
+  .bandControls .bandLetters {
+    grid-template-columns: repeat(9, 1fr);
+  }
+  .directoryIntro h1 {
+    font-size: clamp(42px, 9.2vw, 64px);
+  }
+  .directoryIntro h1 span {
+    font-size: 0.53em;
+  }
+  .directoryIntro p:last-child {
+    font-size: 15px;
+  }
+  .directoryIntro {
+    padding: 34px 0;
+  }
+  .bandControls .bandLine {
+    flex-wrap: wrap;
+    row-gap: 14px;
+  }
+  .bandCount {
+    font-size: 13px;
+    gap: 7px;
+  }
+  .bandScope button {
+    padding: 0 10px;
+  }
+  .bandContent {
+    display: block;
+    padding: 34px 0 48px;
+  }
+  .discography {
+    margin-top: 40px;
+  }
+  .bandGroup {
+    grid-template-columns: 14% 1fr;
+  }
+  .bandIntro .wrap {
+    padding: 30px 0 36px;
+  }
+  .bandText {
+    width: 63%;
+  }
+  .bandIntro h1 {
+    font-size: 8vw;
+    margin: 12px 0;
+  }
+  .bandIntro h1.longName {
+    font-size: 6.5vw;
+  }
+  .bandOrigin {
+    font-size: 14px;
+  }
+  .bandOrigin span {
+    margin: 0 3px;
+  }
+  .sleeve {
+    width: 34%;
+  }
+}
+@media (max-width: 540px) {
+  .bandGrid,
+  .explore .bandGrid {
+    grid-template-columns: 1fr;
+  }
+  .bandGrid a {
+    min-height: 74px;
+  }
+  .bandGroup {
+    margin-top: 21px;
+    padding-top: 6px;
+  }
+  .bandGroup:first-of-type h2 {
+    font-size: 22px;
+  }
+  .bandIntro .wrap {
+    display: block;
+    padding: 26px 0 30px;
+  }
+  .bandText {
+    width: 100%;
+  }
+  .bandIntro h1,
+  .bandIntro h1.longName {
+    font-size: clamp(42px, 11vw, 54px);
+  }
+  .sleeve {
+    width: 55%;
+    margin: 26px auto 5px;
+  }
+  .bandIntro {
+    background-position: center;
+  }
+  .directoryIntro h1 {
+    font-size: 10vw;
+  }
+  .bandSearch {
+    padding-inline: 10px;
+    gap: 9px;
+  }
+  .directoryIntro p:last-child {
+    max-width: 260px;
+  }
+  .bandMenu .bandSearch input {
+    height: 42px;
+  }
+}
+.members {
+  margin-top: 28px;
+}
+.members h3 {
+  font:
+    650 12px/1.5 'Commissioner Variable',
+    sans-serif;
+  letter-spacing: 1.5px;
+  color: #ed8383;
+}
+.members ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 0;
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+.members li {
+  font-size: 16px;
+  font-weight: 520;
+  display: flex;
+  align-items: center;
+}
+.members li:not(:last-child)::after {
+  content: '';
+  margin: 0 11px;
+  display: block;
+  width: 4px;
+  height: 4px;
+  background: var(--red);
+  border-radius: 50%;
+}
